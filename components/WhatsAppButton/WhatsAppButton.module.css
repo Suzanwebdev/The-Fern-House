@@ -1,0 +1,53 @@
+.fab {
+  position: fixed;
+  right: var(--space-6);
+  bottom: var(--space-6);
+  z-index: 95;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #128c7e;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: var(--shadow-lg);
+  transform: translate3d(0, 0, 0);
+  transition:
+    transform 0.3s var(--ease-smooth),
+    box-shadow 0.3s var(--ease-smooth),
+    filter 0.3s var(--ease-smooth);
+}
+
+.fab:hover {
+  transform: translate3d(0, -3px, 0) scale(1.03);
+  box-shadow: 0 22px 50px rgba(26, 31, 29, 0.18);
+  filter: brightness(1.05);
+}
+
+.fab:active {
+  transform: translate3d(0, 0, 0) scale(0.98);
+}
+
+.icon {
+  width: 30px;
+  height: 30px;
+}
+
+@media (max-width: 480px) {
+  .fab {
+    right: var(--space-4);
+    bottom: var(--space-4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fab {
+    transition: none;
+  }
+
+  .fab:hover {
+    transform: none;
+  }
+}
